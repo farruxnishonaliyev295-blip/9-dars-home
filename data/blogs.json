@@ -1,0 +1,18 @@
+[
+  {
+    "id": 2,
+    "title": "Node.",
+    "content": "Node.js backend  ",
+    "userId": 2,
+    "createdAt": "2026-03-11T03:11:09.293Z",
+    "updatedAt": "2026-03-11T03:22:44.355Z"
+  },
+  {
+    "id": 2,
+    "title": "next.js haqida",
+    "content": "next.js backend uchun juda mashhur platforma",
+    "userId": 1,
+    "createdAt": "2026-03-11T03:22:32.715Z",
+    "updatedAt": "2026-03-11T03:22:32.715Z"
+  }
+]
